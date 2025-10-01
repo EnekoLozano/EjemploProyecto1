@@ -41,7 +41,8 @@ public class VentanaEjemplo1 extends JFrame {
 	public static void main(String[] args) {
 		VentanaEjemplo1 ventanaEjemplo1 = new VentanaEjemplo1();
 		ventanaEjemplo1.setVisible(true);
-		System.out.println("Hola");
+		System.out.println("Hola1, hola2");
 		
 	}
 }
+
